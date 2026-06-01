@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+# Placeholder for vLLM and AutoGen dependencies
+# vllm
+# autogen

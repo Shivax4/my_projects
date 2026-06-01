@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+faiss-cpu
+neo4j
+langchain
+llama-index
+# Placeholder for additional RAG libs if needed
